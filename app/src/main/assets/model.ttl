@@ -1,0 +1,1835 @@
+@prefix : <http://www.example.org/organization#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xml: <http://www.w3.org/XML/1998/namespace> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@base <http://www.example.org/organization#> .
+
+<http://www.example.org/organization> rdf:type owl:Ontology .
+
+#################################################################
+#    Object Properties
+#################################################################
+
+###  http://www.example.org/organization#Frequent
+:Frequent rdf:type owl:ObjectProperty ;
+          rdfs:subPropertyOf owl:topObjectProperty ;
+          rdfs:domain :Employee ;
+          rdfs:range :InternalSpace ,
+                     :Staircase .
+
+
+###  http://www.example.org/organization#adjacentTo
+:adjacentTo rdf:type owl:ObjectProperty ,
+                     owl:SymmetricProperty ;
+            rdfs:domain :InternalSpace ;
+            rdfs:range :InternalSpace .
+
+
+###  http://www.example.org/organization#adressedToInternalSpace
+:adressedToInternalSpace rdf:type owl:ObjectProperty ;
+                         rdfs:subPropertyOf owl:topObjectProperty ;
+                         rdfs:domain :SensingRequest ;
+                         rdfs:range :InternalSpace .
+
+
+###  http://www.example.org/organization#adressedToOrganizationalUnit
+:adressedToOrganizationalUnit rdf:type owl:ObjectProperty ;
+                              rdfs:subPropertyOf owl:topObjectProperty ;
+                              rdfs:domain :SensingRequest ;
+                              rdfs:range :Organizational_unit .
+
+
+###  http://www.example.org/organization#adressedToRole
+:adressedToRole rdf:type owl:ObjectProperty ;
+                rdfs:subPropertyOf owl:topObjectProperty ;
+                rdfs:domain :SensingRequest ;
+                rdfs:range :Position .
+
+
+###  http://www.example.org/organization#adressedToSpatialUnit
+:adressedToSpatialUnit rdf:type owl:ObjectProperty ;
+                       rdfs:subPropertyOf owl:topObjectProperty ;
+                       rdfs:domain :SensingRequest ;
+                       rdfs:range :ExternalFacility .
+
+
+###  http://www.example.org/organization#alternativeToStaircase
+:alternativeToStaircase rdf:type owl:ObjectProperty ;
+                        rdfs:subPropertyOf owl:topObjectProperty ;
+                        rdf:type owl:SymmetricProperty ;
+                        rdfs:domain :Elevator ;
+                        rdfs:range :Staircase .
+
+
+###  http://www.example.org/organization#assignedToInternalSpace
+:assignedToInternalSpace rdf:type owl:ObjectProperty ;
+                         owl:inverseOf :hasAssignedEmployee ;
+                         rdfs:domain :Employee ;
+                         rdfs:range :InternalSpace .
+
+
+###  http://www.example.org/organization#assignedToOrganizationalUnit
+:assignedToOrganizationalUnit rdf:type owl:ObjectProperty ;
+                              rdfs:subPropertyOf owl:topObjectProperty ;
+                              rdfs:domain :Employee ;
+                              rdfs:range :Organizational_unit .
+
+
+###  http://www.example.org/organization#connectsFloor
+:connectsFloor rdf:type owl:ObjectProperty ;
+               rdfs:subPropertyOf owl:topObjectProperty ;
+               owl:inverseOf :isConnectedByStaircase ;
+               rdfs:domain :Elevator ,
+                           :Staircase ;
+               rdfs:range :Floor .
+
+
+###  http://www.example.org/organization#containsEquipment
+:containsEquipment rdf:type owl:ObjectProperty ;
+                   rdfs:subPropertyOf owl:topObjectProperty ;
+                   owl:inverseOf :isContainedInInternalSpace ;
+                   rdfs:domain :InternalSpace ;
+                   rdfs:range :FurnitureAndEquipment .
+
+
+###  http://www.example.org/organization#containsFloor
+:containsFloor rdf:type owl:ObjectProperty ;
+               owl:inverseOf :isFloorOf ;
+               rdf:type owl:TransitiveProperty ;
+               rdfs:domain :Building ;
+               rdfs:range :Floor .
+
+
+###  http://www.example.org/organization#containsInternalSpace
+:containsInternalSpace rdf:type owl:ObjectProperty ;
+                       owl:inverseOf :isInternalSpaceOf ;
+                       rdf:type owl:TransitiveProperty ;
+                       rdfs:domain :Floor ;
+                       rdfs:range :InternalSpace .
+
+
+###  http://www.example.org/organization#hasAssignedEmployee
+:hasAssignedEmployee rdf:type owl:ObjectProperty ;
+                     rdfs:subPropertyOf owl:topObjectProperty .
+
+
+###  http://www.example.org/organization#hasElevator
+:hasElevator rdf:type owl:ObjectProperty ;
+             rdfs:subPropertyOf owl:topObjectProperty ;
+             owl:inverseOf :isInBuilding ;
+             rdfs:domain :Building ;
+             rdfs:range :Elevator .
+
+
+###  http://www.example.org/organization#hasEmployee
+:hasEmployee rdf:type owl:ObjectProperty ;
+             rdfs:subPropertyOf owl:topObjectProperty ;
+             rdfs:domain :Organization ;
+             rdfs:range :Employee .
+
+
+###  http://www.example.org/organization#hasExternalFacility
+:hasExternalFacility rdf:type owl:ObjectProperty ;
+                     owl:inverseOf :isExternalFacilityOf ;
+                     rdfs:domain :Organization ,
+                                 :Organizational_unit ;
+                     rdfs:range :ExternalFacility .
+
+
+###  http://www.example.org/organization#hasManager
+:hasManager rdf:type owl:ObjectProperty ;
+            rdfs:subPropertyOf owl:topObjectProperty ;
+            owl:inverseOf :isManagerOf ;
+            rdfs:domain :Organizational_unit ;
+            rdfs:range :Employee .
+
+
+###  http://www.example.org/organization#hasPosition
+:hasPosition rdf:type owl:ObjectProperty ;
+             rdfs:subPropertyOf owl:topObjectProperty ;
+             rdfs:domain :Employee ;
+             rdfs:range :Position .
+
+
+###  http://www.example.org/organization#hasRelatedSensingRequest
+:hasRelatedSensingRequest rdf:type owl:ObjectProperty ;
+                          rdfs:subPropertyOf owl:topObjectProperty ;
+                          rdfs:domain :Organization ;
+                          rdfs:range :SensingRequest .
+
+
+###  http://www.example.org/organization#hasStaircase
+:hasStaircase rdf:type owl:ObjectProperty ;
+              rdfs:subPropertyOf owl:topObjectProperty ;
+              owl:inverseOf :isStaircaseOf ;
+              rdfs:domain :Building ;
+              rdfs:range :Staircase .
+
+
+###  http://www.example.org/organization#hasSubOrganizationUnit
+:hasSubOrganizationUnit rdf:type owl:ObjectProperty ;
+                        owl:inverseOf :isSubOrganizationUnitOf ;
+                        rdf:type owl:TransitiveProperty ;
+                        rdfs:domain :Organization ,
+                                    :Organizational_unit ;
+                        rdfs:range :Organizational_unit .
+
+
+###  http://www.example.org/organization#hasSubordinate
+:hasSubordinate rdf:type owl:ObjectProperty ;
+                rdfs:subPropertyOf owl:topObjectProperty ;
+                owl:inverseOf :isSubordinateOf ;
+                rdf:type owl:TransitiveProperty ;
+                rdfs:domain :Employee ;
+                rdfs:range :Employee ;
+                rdfs:comment "Relates an employee to their direct or indirect subordinate in the organizational hierarchy." .
+
+
+###  http://www.example.org/organization#isConnectedByStaircase
+:isConnectedByStaircase rdf:type owl:ObjectProperty ;
+                        rdfs:subPropertyOf owl:topObjectProperty ;
+                        rdfs:domain :Floor ;
+                        rdfs:range :Staircase .
+
+
+###  http://www.example.org/organization#isContainedInInternalSpace
+:isContainedInInternalSpace rdf:type owl:ObjectProperty ;
+                            rdfs:domain :FurnitureAndEquipment ;
+                            rdfs:range :InternalSpace .
+
+
+###  http://www.example.org/organization#isExternalFacilityOf
+:isExternalFacilityOf rdf:type owl:ObjectProperty ;
+                      rdfs:subPropertyOf owl:topObjectProperty ;
+                      rdfs:domain :ExternalFacility ;
+                      rdfs:range :Organization .
+
+
+###  http://www.example.org/organization#isFloorOf
+:isFloorOf rdf:type owl:ObjectProperty ;
+           rdfs:subPropertyOf owl:topObjectProperty ;
+           rdfs:domain :Floor ;
+           rdfs:range :Building .
+
+
+###  http://www.example.org/organization#isInBuilding
+:isInBuilding rdf:type owl:ObjectProperty ;
+              rdfs:subPropertyOf owl:topObjectProperty ;
+              rdfs:domain :Elevator ;
+              rdfs:range :Building .
+
+
+###  http://www.example.org/organization#isInternalSpaceOf
+:isInternalSpaceOf rdf:type owl:ObjectProperty ;
+                   rdfs:subPropertyOf owl:topObjectProperty ;
+                   rdfs:domain :InternalSpace ;
+                   rdfs:range :Floor .
+
+
+###  http://www.example.org/organization#isManagerOf
+:isManagerOf rdf:type owl:ObjectProperty ;
+             rdfs:subPropertyOf owl:topObjectProperty ;
+             rdfs:domain :Employee ;
+             rdfs:range :Organizational_unit .
+
+
+###  http://www.example.org/organization#isStaircaseOf
+:isStaircaseOf rdf:type owl:ObjectProperty ;
+               rdfs:subPropertyOf owl:topObjectProperty ;
+               rdfs:domain :Staircase ;
+               rdfs:range :Building .
+
+
+###  http://www.example.org/organization#isSubOrganizationUnitOf
+:isSubOrganizationUnitOf rdf:type owl:ObjectProperty ;
+                         rdfs:subPropertyOf owl:topObjectProperty ;
+                         rdfs:domain :Organizational_unit ;
+                         rdfs:range :Organizational_unit .
+
+
+###  http://www.example.org/organization#isSubordinateOf
+:isSubordinateOf rdf:type owl:ObjectProperty ;
+                 rdfs:subPropertyOf owl:topObjectProperty ;
+                 rdf:type owl:TransitiveProperty ;
+                 rdfs:domain :Employee ;
+                 rdfs:range :Employee ;
+                 rdfs:comment "Relates an employee to their direct or indirect superior in the organizational hierarchy." .
+
+
+#################################################################
+#    Data properties
+#################################################################
+
+###  http://www.example.org/organization#Size
+:Size rdf:type owl:DatatypeProperty ;
+      rdfs:subPropertyOf owl:topDataProperty ;
+      rdfs:domain :FurnitureAndEquipment ;
+      rdfs:range xsd:string .
+
+
+###  http://www.example.org/organization#buttonOptions
+:buttonOptions rdf:type owl:DatatypeProperty ;
+               rdfs:subPropertyOf owl:topDataProperty ;
+               rdfs:domain :SensingRequest ;
+               rdfs:range xsd:string .
+
+
+###  http://www.example.org/organization#content
+:content rdf:type owl:DatatypeProperty ;
+         rdfs:subPropertyOf owl:topDataProperty ;
+         rdfs:domain :SensingRequest ;
+         rdfs:range xsd:string .
+
+
+###  http://www.example.org/organization#description
+:description rdf:type owl:DatatypeProperty ;
+             rdfs:domain owl:Thing ;
+             rdfs:range xsd:string .
+
+
+###  http://www.example.org/organization#desired_day_of_the_week
+:desired_day_of_the_week rdf:type owl:DatatypeProperty ;
+                         rdfs:subPropertyOf owl:topDataProperty ;
+                         rdfs:domain :SensingRequest ;
+                         rdfs:range xsd:string .
+
+
+###  http://www.example.org/organization#desired_time_of_the_day
+:desired_time_of_the_day rdf:type owl:DatatypeProperty ;
+                         rdfs:subPropertyOf owl:topDataProperty ;
+                         rdfs:domain :SensingRequest ;
+                         rdfs:range xsd:string .
+
+
+###  http://www.example.org/organization#expiration_date
+:expiration_date rdf:type owl:DatatypeProperty ;
+                 rdfs:subPropertyOf owl:topDataProperty ;
+                 rdfs:domain :FireExtinguisher ;
+                 rdfs:range xsd:dateTime .
+
+
+###  http://www.example.org/organization#firstName
+:firstName rdf:type owl:DatatypeProperty ;
+           rdfs:domain :Employee ;
+           rdfs:range xsd:string .
+
+
+###  http://www.example.org/organization#frequency
+:frequency rdf:type owl:DatatypeProperty ;
+           rdfs:subPropertyOf owl:topDataProperty ;
+           rdfs:domain :SensingRequest ;
+           rdfs:range xsd:string .
+
+
+###  http://www.example.org/organization#hasContactWithClients
+:hasContactWithClients rdf:type owl:DatatypeProperty ;
+                       rdfs:subPropertyOf owl:topDataProperty ;
+                       rdfs:domain :Employee ;
+                       rdfs:range xsd:boolean .
+
+
+###  http://www.example.org/organization#hint
+:hint rdf:type owl:DatatypeProperty ;
+      rdfs:subPropertyOf owl:topDataProperty ;
+      rdfs:domain :SensingRequest ;
+      rdfs:range xsd:string .
+
+
+###  http://www.example.org/organization#lastName
+:lastName rdf:type owl:DatatypeProperty ;
+          rdfs:domain :Employee ;
+          rdfs:range xsd:string .
+
+
+###  http://www.example.org/organization#name
+:name rdf:type owl:DatatypeProperty ;
+      rdfs:domain owl:Thing ;
+      rdfs:range xsd:string .
+
+
+###  http://www.example.org/organization#number
+:number rdf:type owl:DatatypeProperty ;
+        rdfs:domain :InternalSpace ;
+        rdfs:range xsd:string .
+
+
+###  http://www.example.org/organization#parkingCapacity
+:parkingCapacity rdf:type owl:DatatypeProperty ;
+                 rdfs:subPropertyOf owl:topDataProperty ;
+                 rdfs:domain :ParkingLot ;
+                 rdfs:range xsd:integer .
+
+
+###  http://www.example.org/organization#priority
+:priority rdf:type owl:DatatypeProperty ;
+          rdfs:subPropertyOf owl:topDataProperty ;
+          rdfs:domain :Position ;
+          rdfs:range xsd:decimal .
+
+
+###  http://www.example.org/organization#questionType
+:questionType rdf:type owl:DatatypeProperty ;
+              rdfs:subPropertyOf owl:topDataProperty ;
+              rdfs:domain :SensingRequest ;
+              rdfs:range xsd:string .
+
+
+###  http://www.example.org/organization#sensing_request_id
+:sensing_request_id rdf:type owl:DatatypeProperty ;
+                    rdfs:subPropertyOf owl:topDataProperty ;
+                    rdfs:domain :SensingRequest ;
+                    rdfs:range xsd:integer .
+
+
+###  http://www.example.org/organization#user
+:user rdf:type owl:DatatypeProperty ;
+      rdfs:subPropertyOf owl:topDataProperty ;
+      rdfs:domain :Employee ;
+      rdfs:range xsd:string .
+
+
+###  http://www.example.org/organization#why_ask
+:why_ask rdf:type owl:DatatypeProperty ;
+         rdfs:subPropertyOf owl:topDataProperty ;
+         rdfs:domain :SensingRequest ;
+         rdfs:range xsd:string .
+
+
+###  http://www.example.org/organization#workplace
+:workplace rdf:type owl:DatatypeProperty ;
+           rdfs:subPropertyOf owl:topDataProperty ;
+           rdfs:domain :Employee ;
+           rdfs:range xsd:string .
+
+
+#################################################################
+#    Classes
+#################################################################
+
+###  http://www.example.org/organization#Bookshelf
+:Bookshelf rdf:type owl:Class ;
+           rdfs:subClassOf :FurnitureAndEquipment .
+
+
+###  http://www.example.org/organization#Building
+:Building rdf:type owl:Class ;
+          rdfs:subClassOf :ExternalFacility .
+
+
+###  http://www.example.org/organization#Cabinet
+:Cabinet rdf:type owl:Class ;
+         rdfs:subClassOf :FurnitureAndEquipment .
+
+
+###  http://www.example.org/organization#Chair
+:Chair rdf:type owl:Class ;
+       rdfs:subClassOf :FurnitureAndEquipment .
+
+
+###  http://www.example.org/organization#Class_Room
+:Class_Room rdf:type owl:Class ;
+            rdfs:subClassOf :InternalSpace .
+
+
+###  http://www.example.org/organization#Coffee_Machine
+:Coffee_Machine rdf:type owl:Class ;
+                rdfs:subClassOf :FurnitureAndEquipment .
+
+
+###  http://www.example.org/organization#Computer
+:Computer rdf:type owl:Class ;
+          rdfs:subClassOf :FurnitureAndEquipment .
+
+
+###  http://www.example.org/organization#Computer_Lab
+:Computer_Lab rdf:type owl:Class ;
+              rdfs:subClassOf :InternalSpace .
+
+
+###  http://www.example.org/organization#Conference_Room
+:Conference_Room rdf:type owl:Class ;
+                 rdfs:subClassOf :InternalSpace .
+
+
+###  http://www.example.org/organization#Cooling_System
+:Cooling_System rdf:type owl:Class ;
+                rdfs:subClassOf :FurnitureAndEquipment .
+
+
+###  http://www.example.org/organization#DataCenter
+:DataCenter rdf:type owl:Class ;
+            rdfs:subClassOf :Building .
+
+
+###  http://www.example.org/organization#Desk
+:Desk rdf:type owl:Class ;
+      rdfs:subClassOf :FurnitureAndEquipment .
+
+
+###  http://www.example.org/organization#Desk_Light
+:Desk_Light rdf:type owl:Class ;
+            rdfs:subClassOf :FurnitureAndEquipment .
+
+
+###  http://www.example.org/organization#Dishwasher
+:Dishwasher rdf:type owl:Class ;
+            rdfs:subClassOf :FurnitureAndEquipment .
+
+
+###  http://www.example.org/organization#Divider
+:Divider rdf:type owl:Class ;
+         rdfs:subClassOf :FurnitureAndEquipment .
+
+
+###  http://www.example.org/organization#Dumbbells
+:Dumbbells rdf:type owl:Class ;
+           rdfs:subClassOf :FurnitureAndEquipment .
+
+
+###  http://www.example.org/organization#EducationalBuilding
+:EducationalBuilding rdf:type owl:Class ;
+                     rdfs:subClassOf :Building .
+
+
+###  http://www.example.org/organization#Elevator
+:Elevator rdf:type owl:Class .
+
+
+###  http://www.example.org/organization#Employee
+:Employee rdf:type owl:Class ;
+          rdfs:subClassOf owl:Thing .
+
+
+###  http://www.example.org/organization#Exercise_Mat
+:Exercise_Mat rdf:type owl:Class ;
+              rdfs:subClassOf :FurnitureAndEquipment .
+
+
+###  http://www.example.org/organization#ExternalFacility
+:ExternalFacility rdf:type owl:Class ;
+                  rdfs:subClassOf owl:Thing .
+
+
+###  http://www.example.org/organization#FireExtinguisher
+:FireExtinguisher rdf:type owl:Class ;
+                  rdfs:subClassOf :FurnitureAndEquipment .
+
+
+###  http://www.example.org/organization#First_Aid_Kit
+:First_Aid_Kit rdf:type owl:Class ;
+               rdfs:subClassOf :FurnitureAndEquipment .
+
+
+###  http://www.example.org/organization#Floor
+:Floor rdf:type owl:Class ;
+       rdfs:subClassOf owl:Thing .
+
+
+###  http://www.example.org/organization#FurnitureAndEquipment
+:FurnitureAndEquipment rdf:type owl:Class ;
+                       rdfs:subClassOf owl:Thing .
+
+
+###  http://www.example.org/organization#Gym
+:Gym rdf:type owl:Class ;
+     rdfs:subClassOf :InternalSpace .
+
+
+###  http://www.example.org/organization#Hallway
+:Hallway rdf:type owl:Class ;
+         rdfs:subClassOf :InternalSpace .
+
+
+###  http://www.example.org/organization#Hand_Dryer
+:Hand_Dryer rdf:type owl:Class ;
+            rdfs:subClassOf :FurnitureAndEquipment .
+
+
+###  http://www.example.org/organization#Heater
+:Heater rdf:type owl:Class ;
+        rdfs:subClassOf :FurnitureAndEquipment .
+
+
+###  http://www.example.org/organization#InternalSpace
+:InternalSpace rdf:type owl:Class ;
+               rdfs:subClassOf owl:Thing .
+
+
+###  http://www.example.org/organization#Inventory_Scanner
+:Inventory_Scanner rdf:type owl:Class ;
+                   rdfs:subClassOf :FurnitureAndEquipment .
+
+
+###  http://www.example.org/organization#Janitor
+:Janitor rdf:type owl:Class ;
+         rdfs:subClassOf :Position .
+
+
+###  http://www.example.org/organization#Kitchen
+:Kitchen rdf:type owl:Class ;
+         rdfs:subClassOf :InternalSpace .
+
+
+###  http://www.example.org/organization#Laboratory
+:Laboratory rdf:type owl:Class ;
+            rdfs:subClassOf :InternalSpace .
+
+
+###  http://www.example.org/organization#Lights
+:Lights rdf:type owl:Class ;
+        rdfs:subClassOf :FurnitureAndEquipment .
+
+
+###  http://www.example.org/organization#Locker
+:Locker rdf:type owl:Class ;
+        rdfs:subClassOf :FurnitureAndEquipment .
+
+
+###  http://www.example.org/organization#Lounge
+:Lounge rdf:type owl:Class ;
+        rdfs:subClassOf :InternalSpace .
+
+
+###  http://www.example.org/organization#Manager
+:Manager rdf:type owl:Class ;
+         rdfs:subClassOf :Position .
+
+
+###  http://www.example.org/organization#MedicalFacility
+:MedicalFacility rdf:type owl:Class ;
+                 rdfs:subClassOf :Building .
+
+
+###  http://www.example.org/organization#Meeting_Room
+:Meeting_Room rdf:type owl:Class ;
+              rdfs:subClassOf :InternalSpace .
+
+
+###  http://www.example.org/organization#Microphone
+:Microphone rdf:type owl:Class ;
+            rdfs:subClassOf :FurnitureAndEquipment .
+
+
+###  http://www.example.org/organization#Microscope
+:Microscope rdf:type owl:Class ;
+            rdfs:subClassOf :FurnitureAndEquipment .
+
+
+###  http://www.example.org/organization#Microwave
+:Microwave rdf:type owl:Class ;
+           rdfs:subClassOf :FurnitureAndEquipment .
+
+
+###  http://www.example.org/organization#Mirror
+:Mirror rdf:type owl:Class ;
+        rdfs:subClassOf :FurnitureAndEquipment .
+
+
+###  http://www.example.org/organization#Network_Switch
+:Network_Switch rdf:type owl:Class ;
+                rdfs:subClassOf :FurnitureAndEquipment .
+
+
+###  http://www.example.org/organization#OfficeBuilding
+:OfficeBuilding rdf:type owl:Class ;
+                rdfs:subClassOf :Building ;
+                owl:disjointWith :Warehouse .
+
+
+###  http://www.example.org/organization#Open_Space
+:Open_Space rdf:type owl:Class ;
+            rdfs:subClassOf :InternalSpace .
+
+
+###  http://www.example.org/organization#Ordinary_Employee
+:Ordinary_Employee rdf:type owl:Class ;
+                   rdfs:subClassOf :Position .
+
+
+###  http://www.example.org/organization#Organization
+:Organization rdf:type owl:Class ;
+              rdfs:subClassOf owl:Thing .
+
+
+###  http://www.example.org/organization#Organizational_unit
+:Organizational_unit rdf:type owl:Class ;
+                     rdfs:subClassOf owl:Thing .
+
+
+###  http://www.example.org/organization#OtherFacility
+:OtherFacility rdf:type owl:Class ;
+               rdfs:subClassOf :ExternalFacility .
+
+
+###  http://www.example.org/organization#Oven
+:Oven rdf:type owl:Class ;
+      rdfs:subClassOf :FurnitureAndEquipment .
+
+
+###  http://www.example.org/organization#Painting
+:Painting rdf:type owl:Class ;
+          rdfs:subClassOf :FurnitureAndEquipment .
+
+
+###  http://www.example.org/organization#Paper_Storage
+:Paper_Storage rdf:type owl:Class ;
+               rdfs:subClassOf :FurnitureAndEquipment .
+
+
+###  http://www.example.org/organization#ParkingLot
+:ParkingLot rdf:type owl:Class ;
+            rdfs:subClassOf :ExternalFacility .
+
+
+###  http://www.example.org/organization#Plant
+:Plant rdf:type owl:Class ;
+       rdfs:subClassOf :FurnitureAndEquipment .
+
+
+###  http://www.example.org/organization#Podium
+:Podium rdf:type owl:Class ;
+        rdfs:subClassOf :FurnitureAndEquipment .
+
+
+###  http://www.example.org/organization#Position
+:Position rdf:type owl:Class ;
+          rdfs:subClassOf owl:Thing .
+
+
+###  http://www.example.org/organization#Printer
+:Printer rdf:type owl:Class ;
+         rdfs:subClassOf :FurnitureAndEquipment .
+
+
+###  http://www.example.org/organization#ProductionBuilding
+:ProductionBuilding rdf:type owl:Class ;
+                    rdfs:subClassOf :Building .
+
+
+###  http://www.example.org/organization#Projection_Screen
+:Projection_Screen rdf:type owl:Class ;
+                   rdfs:subClassOf :FurnitureAndEquipment .
+
+
+###  http://www.example.org/organization#Projector
+:Projector rdf:type owl:Class ;
+           rdfs:subClassOf :FurnitureAndEquipment .
+
+
+###  http://www.example.org/organization#Protective_Gear
+:Protective_Gear rdf:type owl:Class ;
+                 rdfs:subClassOf :FurnitureAndEquipment .
+
+
+###  http://www.example.org/organization#Reception_Area
+:Reception_Area rdf:type owl:Class ;
+                rdfs:subClassOf :InternalSpace .
+
+
+###  http://www.example.org/organization#Refrigerator
+:Refrigerator rdf:type owl:Class ;
+              rdfs:subClassOf :FurnitureAndEquipment .
+
+
+###  http://www.example.org/organization#Resting_Area
+:Resting_Area rdf:type owl:Class ;
+              rdfs:subClassOf :InternalSpace .
+
+
+###  http://www.example.org/organization#Restroom
+:Restroom rdf:type owl:Class ;
+          rdfs:subClassOf :InternalSpace .
+
+
+###  http://www.example.org/organization#Safe
+:Safe rdf:type owl:Class ;
+      rdfs:subClassOf :FurnitureAndEquipment .
+
+
+###  http://www.example.org/organization#Secretary
+:Secretary rdf:type owl:Class ;
+           rdfs:subClassOf :Position .
+
+
+###  http://www.example.org/organization#SensingRequest
+:SensingRequest rdf:type owl:Class ;
+                rdfs:subClassOf owl:Thing .
+
+
+###  http://www.example.org/organization#Server_Rack
+:Server_Rack rdf:type owl:Class ;
+             rdfs:subClassOf :FurnitureAndEquipment .
+
+
+###  http://www.example.org/organization#Server_Room
+:Server_Room rdf:type owl:Class ;
+             rdfs:subClassOf :InternalSpace .
+
+
+###  http://www.example.org/organization#ServiceBuilding
+:ServiceBuilding rdf:type owl:Class ;
+                 rdfs:subClassOf :Building .
+
+
+###  http://www.example.org/organization#Shelve
+:Shelve rdf:type owl:Class ;
+        rdfs:subClassOf :FurnitureAndEquipment .
+
+
+###  http://www.example.org/organization#Shredder
+:Shredder rdf:type owl:Class ;
+          rdfs:subClassOf :FurnitureAndEquipment .
+
+
+###  http://www.example.org/organization#Sink
+:Sink rdf:type owl:Class ;
+      rdfs:subClassOf :FurnitureAndEquipment .
+
+
+###  http://www.example.org/organization#Soap_Dispenser
+:Soap_Dispenser rdf:type owl:Class ;
+                rdfs:subClassOf :FurnitureAndEquipment .
+
+
+###  http://www.example.org/organization#Sofa
+:Sofa rdf:type owl:Class ;
+      rdfs:subClassOf :FurnitureAndEquipment .
+
+
+###  http://www.example.org/organization#Speakers
+:Speakers rdf:type owl:Class ;
+          rdfs:subClassOf :FurnitureAndEquipment .
+
+
+###  http://www.example.org/organization#Staircase
+:Staircase rdf:type owl:Class ;
+           rdfs:subClassOf owl:Thing .
+
+
+###  http://www.example.org/organization#Storage_Boxe
+:Storage_Boxe rdf:type owl:Class ;
+              rdfs:subClassOf :FurnitureAndEquipment .
+
+
+###  http://www.example.org/organization#Storage_Room
+:Storage_Room rdf:type owl:Class ;
+              rdfs:subClassOf :InternalSpace .
+
+
+###  http://www.example.org/organization#Stove
+:Stove rdf:type owl:Class ;
+       rdfs:subClassOf :FurnitureAndEquipment .
+
+
+###  http://www.example.org/organization#Studio
+:Studio rdf:type owl:Class ;
+        rdfs:subClassOf :InternalSpace .
+
+
+###  http://www.example.org/organization#Table
+:Table rdf:type owl:Class ;
+       rdfs:subClassOf :FurnitureAndEquipment .
+
+
+###  http://www.example.org/organization#Telephone
+:Telephone rdf:type owl:Class ;
+           rdfs:subClassOf :FurnitureAndEquipment .
+
+
+###  http://www.example.org/organization#Toilet
+:Toilet rdf:type owl:Class ;
+        rdfs:subClassOf :FurnitureAndEquipment .
+
+
+###  http://www.example.org/organization#Treadmill
+:Treadmill rdf:type owl:Class ;
+           rdfs:subClassOf :FurnitureAndEquipment .
+
+
+###  http://www.example.org/organization#Warehouse
+:Warehouse rdf:type owl:Class ;
+           rdfs:subClassOf :Building .
+
+
+###  http://www.example.org/organization#Water_Dispenser
+:Water_Dispenser rdf:type owl:Class ;
+                 rdfs:subClassOf :FurnitureAndEquipment .
+
+
+###  http://www.example.org/organization#Whiteboard
+:Whiteboard rdf:type owl:Class ;
+            rdfs:subClassOf :FurnitureAndEquipment .
+
+
+###  http://www.example.org/organization#Workstation
+:Workstation rdf:type owl:Class ;
+             rdfs:subClassOf :FurnitureAndEquipment .
+
+
+###  http://www.example.org/organization#office_room
+:office_room rdf:type owl:Class ;
+             rdfs:subClassOf :InternalSpace .
+
+
+#################################################################
+#    Individuals
+#################################################################
+
+###  http://www.example.org/organization#Alice_Johnson
+:Alice_Johnson rdf:type owl:NamedIndividual ,
+                        :Employee ;
+               :Frequent :StaircaseC ;
+               :assignedToInternalSpace <http://www.example.org/organization#344> ;
+               :assignedToOrganizationalUnit :Division_of_Teleinformatic_Networks_and_Services ;
+               :hasPosition :Secretary ;
+               :firstName "Alice" ;
+               :lastName "Johnson" ;
+               :user "AliceJ" .
+
+
+###  http://www.example.org/organization#CS300
+:CS300 rdf:type owl:NamedIndividual ,
+                :office_room ;
+       :adjacentTo :CS301 ;
+       :isInternalSpaceOf :Floor3 ;
+       :name "OfficeCS300" ;
+       :number "CS300" .
+
+
+###  http://www.example.org/organization#CS301
+:CS301 rdf:type owl:NamedIndividual ,
+                :office_room ;
+       :isInternalSpaceOf :Floor3 ;
+       :name "OfficeCS301" ;
+       :number "CS301" .
+
+
+###  http://www.example.org/organization#CS302
+:CS302 rdf:type owl:NamedIndividual ,
+                :Computer_Lab ;
+       :isInternalSpaceOf :Floor3 ;
+       :name "ComputerCS302" ;
+       :number "CS302" .
+
+
+###  http://www.example.org/organization#CS303
+:CS303 rdf:type owl:NamedIndividual ,
+                :Server_Room ;
+       :adjacentTo :CS302 ,
+                   :CS304 ;
+       :isInternalSpaceOf :Floor3 ;
+       :name "CS303Serverroom" ;
+       :number "CS303" .
+
+
+###  http://www.example.org/organization#CS304
+:CS304 rdf:type owl:NamedIndividual ,
+                :Computer_Lab ;
+       :adjacentTo :CSRestroom1 ;
+       :isInternalSpaceOf :Floor3 ;
+       :name "ComputerCS304" ;
+       :number "CS304" .
+
+
+###  http://www.example.org/organization#CS305
+:CS305 rdf:type owl:NamedIndividual ,
+                :office_room ;
+       :adjacentTo :CS306 ,
+                   :CSRestroom1 ;
+       :isInternalSpaceOf :Floor3 ;
+       :name "OfficeCS305" ;
+       :number "CS305" .
+
+
+###  http://www.example.org/organization#CS306
+:CS306 rdf:type owl:NamedIndividual ,
+                :office_room ;
+       :isInternalSpaceOf :Floor3 ;
+       :name "OfficeCS306" ;
+       :number "CS306" .
+
+
+###  http://www.example.org/organization#CSHallway1
+:CSHallway1 rdf:type owl:NamedIndividual ,
+                     :Hallway ;
+            :adjacentTo :CS300 ,
+                        :CS301 ,
+                        :CS302 ,
+                        :CS303 ,
+                        :CS305 ,
+                        :CS306 ;
+            :isInternalSpaceOf :Floor3 ;
+            :name "CSHallway1" .
+
+
+###  http://www.example.org/organization#CSRestroom1
+:CSRestroom1 rdf:type owl:NamedIndividual ,
+                      :Restroom ;
+             :isInternalSpaceOf :Floor3 ;
+             :name "CSRestroom1" .
+
+
+###  http://www.example.org/organization#Chair1
+:Chair1 rdf:type owl:NamedIndividual ,
+                 :Chair ;
+        :isContainedInInternalSpace <http://www.example.org/organization#343> ;
+        :name "Chair1" .
+
+
+###  http://www.example.org/organization#CoffeMachineKithen1
+:CoffeMachineKithen1 rdf:type owl:NamedIndividual ,
+                              :Coffee_Machine ;
+                     :isContainedInInternalSpace <http://www.example.org/organization#342> ;
+                     :name "CoffeMachineKithen1" .
+
+
+###  http://www.example.org/organization#Computer1
+:Computer1 rdf:type owl:NamedIndividual ,
+                    :Computer ;
+           :isContainedInInternalSpace <http://www.example.org/organization#338> ;
+           :name "Computer1" .
+
+
+###  http://www.example.org/organization#Computer10
+:Computer10 rdf:type owl:NamedIndividual ,
+                     :Computer ;
+            :isContainedInInternalSpace <http://www.example.org/organization#348> ;
+            :name "Computer10" .
+
+
+###  http://www.example.org/organization#Computer11
+:Computer11 rdf:type owl:NamedIndividual ,
+                     :Computer ;
+            :isContainedInInternalSpace <http://www.example.org/organization#349> ;
+            :name "Computer11" .
+
+
+###  http://www.example.org/organization#Computer12
+:Computer12 rdf:type owl:NamedIndividual ,
+                     :Computer ;
+            :isContainedInInternalSpace :CS300 ;
+            :name "Computer12" .
+
+
+###  http://www.example.org/organization#Computer13
+:Computer13 rdf:type owl:NamedIndividual ,
+                     :Computer ;
+            :isContainedInInternalSpace :CS301 ;
+            :name "Computer13" .
+
+
+###  http://www.example.org/organization#Computer14
+:Computer14 rdf:type owl:NamedIndividual ,
+                     :Computer ;
+            :isContainedInInternalSpace :CS302 ;
+            :name "Computer14" .
+
+
+###  http://www.example.org/organization#Computer15
+:Computer15 rdf:type owl:NamedIndividual ,
+                     :Computer ;
+            :isContainedInInternalSpace :CS303 ;
+            :name "Computer15" .
+
+
+###  http://www.example.org/organization#Computer16
+:Computer16 rdf:type owl:NamedIndividual ,
+                     :Computer ;
+            :isContainedInInternalSpace :CS304 ;
+            :name "Computer16" .
+
+
+###  http://www.example.org/organization#Computer17
+:Computer17 rdf:type owl:NamedIndividual ,
+                     :Computer ;
+            :isContainedInInternalSpace :CS305 ;
+            :name "Computer17" .
+
+
+###  http://www.example.org/organization#Computer18
+:Computer18 rdf:type owl:NamedIndividual ,
+                     :Computer ;
+            :isContainedInInternalSpace :CS306 ;
+            :name "Computer18" .
+
+
+###  http://www.example.org/organization#Computer19
+:Computer19 rdf:type owl:NamedIndividual ,
+                     :Computer ;
+            :isContainedInInternalSpace :CS302 ;
+            :name "Computer19" .
+
+
+###  http://www.example.org/organization#Computer2
+:Computer2 rdf:type owl:NamedIndividual ,
+                    :Computer ;
+           :isContainedInInternalSpace <http://www.example.org/organization#339> ;
+           :name "Computer2" .
+
+
+###  http://www.example.org/organization#Computer20
+:Computer20 rdf:type owl:NamedIndividual ,
+                     :Computer ;
+            :isContainedInInternalSpace :CS302 ;
+            :name "Computer20" .
+
+
+###  http://www.example.org/organization#Computer21
+:Computer21 rdf:type owl:NamedIndividual ,
+                     :Computer ;
+            :isContainedInInternalSpace :CS302 ;
+            :name "Computer21" .
+
+
+###  http://www.example.org/organization#Computer22
+:Computer22 rdf:type owl:NamedIndividual ,
+                     :Computer ;
+            :isContainedInInternalSpace :CS302 ;
+            :name "Computer22" .
+
+
+###  http://www.example.org/organization#Computer23
+:Computer23 rdf:type owl:NamedIndividual ,
+                     :Computer ;
+            :isContainedInInternalSpace :CS302 ;
+            :name "Computer23" .
+
+
+###  http://www.example.org/organization#Computer24
+:Computer24 rdf:type owl:NamedIndividual ,
+                     :Computer ;
+            :isContainedInInternalSpace :CS302 ;
+            :name "Computer24" .
+
+
+###  http://www.example.org/organization#Computer25
+:Computer25 rdf:type owl:NamedIndividual ,
+                     :Computer ;
+            :isContainedInInternalSpace :CS302 ;
+            :name "Computer25" .
+
+
+###  http://www.example.org/organization#Computer26
+:Computer26 rdf:type owl:NamedIndividual ,
+                     :Computer ;
+            :isContainedInInternalSpace :CS302 ;
+            :name "Computer26" .
+
+
+###  http://www.example.org/organization#Computer27
+:Computer27 rdf:type owl:NamedIndividual ,
+                     :Computer ;
+            :isContainedInInternalSpace :CS302 ;
+            :name "Computer27" .
+
+
+###  http://www.example.org/organization#Computer28
+:Computer28 rdf:type owl:NamedIndividual ,
+                     :Computer ;
+            :isContainedInInternalSpace :CS302 ;
+            :name "Computer28" .
+
+
+###  http://www.example.org/organization#Computer29
+:Computer29 rdf:type owl:NamedIndividual ,
+                     :Computer ;
+            :isContainedInInternalSpace :CS304 ;
+            :name "Computer29" .
+
+
+###  http://www.example.org/organization#Computer3
+:Computer3 rdf:type owl:NamedIndividual ,
+                    :Computer ;
+           :isContainedInInternalSpace <http://www.example.org/organization#340> ;
+           :name "Computer3" .
+
+
+###  http://www.example.org/organization#Computer30
+:Computer30 rdf:type owl:NamedIndividual ,
+                     :Computer ;
+            :isContainedInInternalSpace :CS304 ;
+            :name "Computer30" .
+
+
+###  http://www.example.org/organization#Computer31
+:Computer31 rdf:type owl:NamedIndividual ,
+                     :Computer ;
+            :isContainedInInternalSpace :CS304 ;
+            :name "Computer31" .
+
+
+###  http://www.example.org/organization#Computer32
+:Computer32 rdf:type owl:NamedIndividual ,
+                     :Computer ;
+            :isContainedInInternalSpace :CS304 ;
+            :name "Computer32" .
+
+
+###  http://www.example.org/organization#Computer33
+:Computer33 rdf:type owl:NamedIndividual ,
+                     :Computer ;
+            :isContainedInInternalSpace :CS304 ;
+            :name "Computer33" .
+
+
+###  http://www.example.org/organization#Computer34
+:Computer34 rdf:type owl:NamedIndividual ,
+                     :Computer ;
+            :isContainedInInternalSpace :CS304 ;
+            :name "Computer34" .
+
+
+###  http://www.example.org/organization#Computer35
+:Computer35 rdf:type owl:NamedIndividual ,
+                     :Computer ;
+            :isContainedInInternalSpace :CS304 ;
+            :name "Computer35" .
+
+
+###  http://www.example.org/organization#Computer36
+:Computer36 rdf:type owl:NamedIndividual ,
+                     :Computer ;
+            :isContainedInInternalSpace :CS304 ;
+            :name "Computer36" .
+
+
+###  http://www.example.org/organization#Computer37
+:Computer37 rdf:type owl:NamedIndividual ,
+                     :Computer ;
+            :isContainedInInternalSpace :CS304 ;
+            :name "Computer37" .
+
+
+###  http://www.example.org/organization#Computer38
+:Computer38 rdf:type owl:NamedIndividual ,
+                     :Computer ;
+            :isContainedInInternalSpace :CS304 ;
+            :name "Computer38" .
+
+
+###  http://www.example.org/organization#Computer4
+:Computer4 rdf:type owl:NamedIndividual ,
+                    :Computer ;
+           :isContainedInInternalSpace <http://www.example.org/organization#341> ;
+           :name "Computer4" .
+
+
+###  http://www.example.org/organization#Computer5
+:Computer5 rdf:type owl:NamedIndividual ,
+                    :Computer ;
+           :isContainedInInternalSpace <http://www.example.org/organization#343> ;
+           :name "Computer5" .
+
+
+###  http://www.example.org/organization#Computer6
+:Computer6 rdf:type owl:NamedIndividual ,
+                    :Computer ;
+           :isContainedInInternalSpace <http://www.example.org/organization#344> ;
+           :name "Computer6" .
+
+
+###  http://www.example.org/organization#Computer7
+:Computer7 rdf:type owl:NamedIndividual ,
+                    :Computer ;
+           :isContainedInInternalSpace <http://www.example.org/organization#345> ;
+           :name "Computer7" .
+
+
+###  http://www.example.org/organization#Computer8
+:Computer8 rdf:type owl:NamedIndividual ,
+                    :Computer ;
+           :isContainedInInternalSpace <http://www.example.org/organization#346> ;
+           :name "Computer8" .
+
+
+###  http://www.example.org/organization#Computer9
+:Computer9 rdf:type owl:NamedIndividual ,
+                    :Computer ;
+           :isContainedInInternalSpace <http://www.example.org/organization#347> ;
+           :name "Computer9" .
+
+
+###  http://www.example.org/organization#DangerousTools
+:DangerousTools rdf:type owl:NamedIndividual ,
+                         :SensingRequest ;
+                :adressedToInternalSpace <http://www.example.org/organization#342> ;
+                :buttonOptions "YES,NO" ;
+                :content "Have you seen any dangerous tools left on the floor today?" ;
+                :desired_day_of_the_week "FRIDAY" ;
+                :desired_time_of_the_day "EVENING" ;
+                :frequency "ONCE_A_WEEK" ;
+                :hint "Please go to the workshop and verify if the dangerous tools like blades, saws or hammers are left on the floor." ;
+                :priority 9 ;
+                :questionType "close_ended" ;
+                :sensing_request_id 2 ;
+                :why_ask "We need to verify workplace health and safety rules" .
+
+
+###  http://www.example.org/organization#Daniel_Moore
+:Daniel_Moore rdf:type owl:NamedIndividual ,
+                       :Employee ;
+              :assignedToInternalSpace <http://www.example.org/organization#349> ;
+              :assignedToOrganizationalUnit :Division_of_Teleinformatic_Networks_and_Services ;
+              :hasPosition :Lecturer ;
+              :firstName "Daniel" ;
+              :lastName "Moore" ;
+              :user "DanM" .
+
+
+###  http://www.example.org/organization#Division_of_Teleinformatic_Networks_and_Services
+:Division_of_Teleinformatic_Networks_and_Services rdf:type owl:NamedIndividual ,
+                                                           :Organizational_unit ;
+                                                  :hasManager :Robert_Miller ;
+                                                  :name "Division_of_Teleinformatic_Networks_and_Services" .
+
+
+###  http://www.example.org/organization#Edward_Whitmore
+:Edward_Whitmore rdf:type owl:NamedIndividual ,
+                          :Employee ;
+                 :assignedToInternalSpace <http://www.example.org/organization#115> ;
+                 :assignedToOrganizationalUnit :Faculty_of_Electronics_and_Information_Technology ;
+                 :hasPosition :Manager ;
+                 :hasSubordinate :James_Anderson ;
+                 :firstName "Edward" ;
+                 :lastName "Whitmore" ;
+                 :user "EdwardW" .
+
+
+###  http://www.example.org/organization#ElevetorC
+:ElevetorC rdf:type owl:NamedIndividual ,
+                    :Elevator ;
+           :alternativeToStaircase :StaircaseC ;
+           :connectsFloor :Floor0 ,
+                          :Floor1 ,
+                          :Floor2 ,
+                          :Floor3 ,
+                          :Floor4 ,
+                          :Floor5 ;
+           :name "ElevatorC" .
+
+
+###  http://www.example.org/organization#ElevetorCS
+:ElevetorCS rdf:type owl:NamedIndividual ,
+                     :Elevator ;
+            :alternativeToStaircase :StaircaseCS ;
+            :connectsFloor :Floor0 ,
+                           :Floor1 ,
+                           :Floor2 ,
+                           :Floor3 ,
+                           :Floor4 ,
+                           :Floor5 ;
+            :name "ElevatorCS" .
+
+
+###  http://www.example.org/organization#Emily_Davis
+:Emily_Davis rdf:type owl:NamedIndividual ,
+                      :Employee ;
+             :assignedToInternalSpace <http://www.example.org/organization#346> ;
+             :assignedToOrganizationalUnit :Division_of_Teleinformatic_Networks_and_Services ;
+             :hasPosition :Lecturer ,
+                          :Researcher ;
+             :firstName "Emily" ;
+             :lastName "Davis" ;
+             :user "EmilyD" .
+
+
+###  http://www.example.org/organization#FEITParking
+:FEITParking rdf:type owl:NamedIndividual ,
+                      :ParkingLot ;
+             :name "FEITParking" ;
+             :parkingCapacity 300 .
+
+
+###  http://www.example.org/organization#FEIT_Building
+:FEIT_Building rdf:type owl:NamedIndividual ,
+                        :EducationalBuilding ;
+               :containsFloor :Floor0 ,
+                              :Floor1 ,
+                              :Floor2 ,
+                              :Floor3 ,
+                              :Floor4 ,
+                              :Floor5 ;
+               :hasElevator :ElevetorC ;
+               :hasStaircase :StaircaseC ;
+               :name "FEIT Building" .
+
+
+###  http://www.example.org/organization#Faculty_of_Electronics_and_Information_Technology
+:Faculty_of_Electronics_and_Information_Technology rdf:type owl:NamedIndividual ,
+                                                            :Organizational_unit ;
+                                                   :hasExternalFacility :FEITParking ,
+                                                                        :FEIT_Building ;
+                                                   :hasManager :Edward_Whitmore ;
+                                                   :name "Faculty_of_Electronics_and_Information_Technology" .
+
+
+###  http://www.example.org/organization#Floor0
+:Floor0 rdf:type owl:NamedIndividual ,
+                 :Floor ;
+        :name "Floor0" .
+
+
+###  http://www.example.org/organization#Floor1
+:Floor1 rdf:type owl:NamedIndividual ,
+                 :Floor ;
+        :name "Floor1" .
+
+
+###  http://www.example.org/organization#Floor2
+:Floor2 rdf:type owl:NamedIndividual ,
+                 :Floor ;
+        :name "Floor2" .
+
+
+###  http://www.example.org/organization#Floor3
+:Floor3 rdf:type owl:NamedIndividual ,
+                 :Floor ;
+        :name "Floor3" .
+
+
+###  http://www.example.org/organization#Floor4
+:Floor4 rdf:type owl:NamedIndividual ,
+                 :Floor ;
+        :name "Floor4" .
+
+
+###  http://www.example.org/organization#Floor5
+:Floor5 rdf:type owl:NamedIndividual ,
+                 :Floor ;
+        :name "Floor5" .
+
+
+###  http://www.example.org/organization#Hallway1
+:Hallway1 rdf:type owl:NamedIndividual ,
+                   :Hallway ;
+          :adjacentTo <http://www.example.org/organization#338> ,
+                      <http://www.example.org/organization#339> ,
+                      <http://www.example.org/organization#340> ,
+                      <http://www.example.org/organization#341> ,
+                      <http://www.example.org/organization#342> ,
+                      <http://www.example.org/organization#343> ,
+                      <http://www.example.org/organization#344> ,
+                      <http://www.example.org/organization#345> ,
+                      <http://www.example.org/organization#346> ,
+                      <http://www.example.org/organization#347> ,
+                      <http://www.example.org/organization#348> ,
+                      <http://www.example.org/organization#349> ;
+          :isInternalSpaceOf :Floor3 ;
+          :name "Hallway1" .
+
+
+###  http://www.example.org/organization#Institute_of_Telecommunications_and_Cybersecurity
+:Institute_of_Telecommunications_and_Cybersecurity rdf:type owl:NamedIndividual ,
+                                                            :Organizational_unit ;
+                                                   :hasManager :James_Anderson ;
+                                                   :hasSubOrganizationUnit :Division_of_Teleinformatic_Networks_and_Services ;
+                                                   :isSubOrganizationUnitOf :Faculty_of_Electronics_and_Information_Technology ;
+                                                   :name "Institute_of_Telecommunications_and_Cybersecurity" .
+
+
+###  http://www.example.org/organization#James_Anderson
+:James_Anderson rdf:type owl:NamedIndividual ,
+                         :Employee ;
+                :assignedToInternalSpace <http://www.example.org/organization#510> ;
+                :assignedToOrganizationalUnit :Institute_of_Telecommunications_and_Cybersecurity ;
+                :hasPosition :Manager ,
+                             :Researcher ;
+                :hasSubordinate :Robert_Miller ;
+                :firstName "James" ;
+                :lastName "Anderson" ;
+                :user "JamesA" .
+
+
+###  http://www.example.org/organization#Janitor
+:Janitor rdf:type owl:NamedIndividual ,
+                  :Position ;
+         :name "Janitor" ;
+         :priority 5 .
+
+
+###  http://www.example.org/organization#John_Smith
+:John_Smith rdf:type owl:NamedIndividual ,
+                     :Employee ;
+            :assignedToInternalSpace <http://www.example.org/organization#343> ;
+            :assignedToOrganizationalUnit :Division_of_Teleinformatic_Networks_and_Services ;
+            :hasPosition :Lecturer ;
+            :firstName "John" ;
+            :lastName "Smith" ;
+            :user "JohnS" .
+
+
+###  http://www.example.org/organization#Lecturer
+:Lecturer rdf:type owl:NamedIndividual ,
+                   :Position ;
+          :name "Lecturer" ;
+          :priority 8 .
+
+
+###  http://www.example.org/organization#Manager
+:Manager rdf:type owl:NamedIndividual ,
+                  :Position ;
+         :name "Manager" ;
+         :priority 3 .
+
+
+###  http://www.example.org/organization#Michael_Brown
+:Michael_Brown rdf:type owl:NamedIndividual ,
+                        :Employee ;
+               :assignedToInternalSpace <http://www.example.org/organization#345> ;
+               :assignedToOrganizationalUnit :Division_of_Teleinformatic_Networks_and_Services ;
+               :hasPosition :Janitor ;
+               :firstName "Michael" ;
+               :lastName "Brown" ;
+               :user "MikeB" .
+
+
+###  http://www.example.org/organization#MicrowaveKitchen1
+:MicrowaveKitchen1 rdf:type owl:NamedIndividual ,
+                            :Microwave ;
+                   :isContainedInInternalSpace <http://www.example.org/organization#342> ;
+                   :name "MicrowaveKitchen1" .
+
+
+###  http://www.example.org/organization#RefrigeratorKitchen1
+:RefrigeratorKitchen1 rdf:type owl:NamedIndividual ,
+                               :Refrigerator ;
+                      :isContainedInInternalSpace <http://www.example.org/organization#342> ;
+                      :name "RefrigeratorKitchen1" .
+
+
+###  http://www.example.org/organization#Researcher
+:Researcher rdf:type owl:NamedIndividual ,
+                     :Position ;
+            :name "Researcher" ;
+            :priority 6 .
+
+
+###  http://www.example.org/organization#Restroom1
+:Restroom1 rdf:type owl:NamedIndividual ,
+                    :Restroom ;
+           :isInternalSpaceOf :Floor3 ;
+           :name "Restroom1" .
+
+
+###  http://www.example.org/organization#Robert_Miller
+:Robert_Miller rdf:type owl:NamedIndividual ,
+                        :Employee ;
+               :assignedToInternalSpace <http://www.example.org/organization#347> ;
+               :assignedToOrganizationalUnit :Division_of_Teleinformatic_Networks_and_Services ;
+               :hasPosition :Manager ;
+               :hasSubordinate :Daniel_Moore ,
+                               :Emily_Davis ,
+                               :John_Smith ,
+                               :Michael_Brown ,
+                               :Sophia_Wilson ;
+               :firstName "Robert" ;
+               :lastName "Miller" ;
+               :user "RobM" .
+
+
+###  http://www.example.org/organization#Secretary
+:Secretary rdf:type owl:NamedIndividual ,
+                    :Position ;
+           :name "Secretary" ;
+           :priority 2 .
+
+
+###  http://www.example.org/organization#ServerRack1
+:ServerRack1 rdf:type owl:NamedIndividual ,
+                      :Server_Rack ;
+             :isContainedInInternalSpace :CS303 ;
+             :name "ServerRack1" .
+
+
+###  http://www.example.org/organization#SinkKitchen1
+:SinkKitchen1 rdf:type owl:NamedIndividual ,
+                       :Sink ;
+              :isContainedInInternalSpace <http://www.example.org/organization#342> ;
+              :name "SinkKitchen1" .
+
+
+###  http://www.example.org/organization#Sophia_Wilson
+:Sophia_Wilson rdf:type owl:NamedIndividual ,
+                        :Employee ;
+               :assignedToInternalSpace <http://www.example.org/organization#344> ;
+               :assignedToOrganizationalUnit :Division_of_Teleinformatic_Networks_and_Services ;
+               :hasPosition :Secretary ;
+               :hasSubordinate :Alice_Johnson ;
+               :firstName "Sophia" ;
+               :lastName "Wilson" ;
+               :user "SophiaW" .
+
+
+###  http://www.example.org/organization#StaircaseC
+:StaircaseC rdf:type owl:NamedIndividual ,
+                     :Staircase ;
+            :connectsFloor :Floor0 ,
+                           :Floor1 ,
+                           :Floor2 ,
+                           :Floor3 ,
+                           :Floor4 ,
+                           :Floor5 ;
+            :name "StaircaseC" .
+
+
+###  http://www.example.org/organization#StaircaseCS
+:StaircaseCS rdf:type owl:NamedIndividual ,
+                      :Staircase ;
+             :connectsFloor :Floor0 ,
+                            :Floor1 ,
+                            :Floor2 ,
+                            :Floor3 ,
+                            :Floor4 ,
+                            :Floor5 ;
+             :name "StaircaseCS" .
+
+
+###  http://www.example.org/organization#StoveKitchen1
+:StoveKitchen1 rdf:type owl:NamedIndividual ,
+                        :Stove ;
+               :isContainedInInternalSpace <http://www.example.org/organization#342> ;
+               :name "StoveKitchen1" .
+
+
+###  http://www.example.org/organization#Warsaw_university_of_technology
+:Warsaw_university_of_technology rdf:type owl:NamedIndividual ,
+                                          :Organization ;
+                                 :hasSubOrganizationUnit :Faculty_of_Electronics_and_Information_Technology ;
+                                 :name "Warsaw university of technology" .
+
+
+###  http://www.example.org/organization#115
+<http://www.example.org/organization#115> rdf:type owl:NamedIndividual ,
+                                                   :office_room ;
+                                          :isInternalSpaceOf :Floor1 ;
+                                          :name "Office115" ;
+                                          :number "115" .
+
+
+###  http://www.example.org/organization#338
+<http://www.example.org/organization#338> rdf:type owl:NamedIndividual ,
+                                                   :office_room ;
+                                          :adjacentTo <http://www.example.org/organization#339> ;
+                                          :isInternalSpaceOf :Floor3 ;
+                                          :name "Office338" ;
+                                          :number "338" .
+
+
+###  http://www.example.org/organization#339
+<http://www.example.org/organization#339> rdf:type owl:NamedIndividual ,
+                                                   :office_room ;
+                                          :isInternalSpaceOf :Floor3 ;
+                                          :name "Office339" ;
+                                          :number "339" .
+
+
+###  http://www.example.org/organization#340
+<http://www.example.org/organization#340> rdf:type owl:NamedIndividual ,
+                                                   :office_room ;
+                                          :adjacentTo <http://www.example.org/organization#339> ,
+                                                      <http://www.example.org/organization#341> ;
+                                          :isInternalSpaceOf :Floor3 ;
+                                          :name "Office340" ;
+                                          :number "340" .
+
+
+###  http://www.example.org/organization#341
+<http://www.example.org/organization#341> rdf:type owl:NamedIndividual ,
+                                                   :office_room ;
+                                          :isInternalSpaceOf :Floor3 ;
+                                          :name "Office341" ;
+                                          :number "341" .
+
+
+###  http://www.example.org/organization#342
+<http://www.example.org/organization#342> rdf:type owl:NamedIndividual ,
+                                                   :Kitchen ;
+                                          :adjacentTo <http://www.example.org/organization#341> ,
+                                                      <http://www.example.org/organization#343> ;
+                                          :containsEquipment :SinkKitchen1 ;
+                                          :isInternalSpaceOf :Floor3 ;
+                                          :name "Kitchen342" ;
+                                          :number "342" .
+
+
+###  http://www.example.org/organization#343
+<http://www.example.org/organization#343> rdf:type owl:NamedIndividual ,
+                                                   :office_room ;
+                                          :isInternalSpaceOf :Floor3 ;
+                                          :name "Office343" ;
+                                          :number "343" .
+
+
+###  http://www.example.org/organization#344
+<http://www.example.org/organization#344> rdf:type owl:NamedIndividual ,
+                                                   :office_room ;
+                                          :adjacentTo <http://www.example.org/organization#345> ;
+                                          :isInternalSpaceOf :Floor3 ;
+                                          :name "Office344" ;
+                                          :number "344" .
+
+
+###  http://www.example.org/organization#345
+<http://www.example.org/organization#345> rdf:type owl:NamedIndividual ,
+                                                   :office_room ;
+                                          :isInternalSpaceOf :Floor3 ;
+                                          :name "Office345" ;
+                                          :number "345" .
+
+
+###  http://www.example.org/organization#346
+<http://www.example.org/organization#346> rdf:type owl:NamedIndividual ,
+                                                   :office_room ;
+                                          :adjacentTo <http://www.example.org/organization#345> ,
+                                                      <http://www.example.org/organization#347> ;
+                                          :isInternalSpaceOf :Floor3 ;
+                                          :name "Office346" ;
+                                          :number "346" .
+
+
+###  http://www.example.org/organization#347
+<http://www.example.org/organization#347> rdf:type owl:NamedIndividual ,
+                                                   :office_room ;
+                                          :isInternalSpaceOf :Floor3 ;
+                                          :name "Office347" ;
+                                          :number "347" .
+
+
+###  http://www.example.org/organization#348
+<http://www.example.org/organization#348> rdf:type owl:NamedIndividual ,
+                                                   :office_room ;
+                                          :adjacentTo <http://www.example.org/organization#347> ,
+                                                      <http://www.example.org/organization#349> ;
+                                          :isInternalSpaceOf :Floor3 ;
+                                          :name "Office348" ;
+                                          :number "348" .
+
+
+###  http://www.example.org/organization#349
+<http://www.example.org/organization#349> rdf:type owl:NamedIndividual ,
+                                                   :office_room ;
+                                          :adjacentTo :Restroom1 ;
+                                          :isInternalSpaceOf :Floor3 ;
+                                          :name "Office349" ;
+                                          :number "349" .
+
+
+###  http://www.example.org/organization#510
+<http://www.example.org/organization#510> rdf:type owl:NamedIndividual ,
+                                                   :office_room ;
+                                          :isInternalSpaceOf :Floor5 ;
+                                          :name "Office510" ;
+                                          :number "510" .
+
+
+#################################################################
+#    General axioms
+#################################################################
+
+[ rdf:type owl:AllDisjointClasses ;
+  owl:members ( :Bookshelf
+                :Cabinet
+                :Chair
+                :Coffee_Machine
+                :Computer
+                :Cooling_System
+                :Desk
+                :Desk_Light
+                :Dishwasher
+                :Divider
+                :Dumbbells
+                :Exercise_Mat
+                :FireExtinguisher
+                :First_Aid_Kit
+                :Hand_Dryer
+                :Inventory_Scanner
+                :Lights
+                :Locker
+                :Microphone
+                :Microscope
+                :Microwave
+                :Mirror
+                :Network_Switch
+                :Oven
+                :Paper_Storage
+                :Plant
+                :Podium
+                :Printer
+                :Projection_Screen
+                :Projector
+                :Protective_Gear
+                :Refrigerator
+                :Safe
+                :Server_Rack
+                :Shelve
+                :Shredder
+                :Sink
+                :Soap_Dispenser
+                :Sofa
+                :Speakers
+                :Storage_Boxe
+                :Stove
+                :Table
+                :Telephone
+                :Toilet
+                :Treadmill
+                :Water_Dispenser
+                :Whiteboard
+                :Workstation
+              )
+] .
+
+
+[ rdf:type owl:AllDisjointClasses ;
+  owl:members ( :Building
+                :OtherFacility
+                :ParkingLot
+              )
+] .
+
+
+[ rdf:type owl:AllDisjointClasses ;
+  owl:members ( :Computer_Lab
+                :Conference_Room
+                :Gym
+                :Hallway
+                :Kitchen
+                :Laboratory
+                :Lounge
+                :Meeting_Room
+                :Open_Space
+                :Reception_Area
+                :Resting_Area
+                :Restroom
+                :Server_Room
+                :Storage_Room
+                :Studio
+                :office_room
+              )
+] .
+
+
+[ rdf:type owl:AllDisjointClasses ;
+  owl:members ( :DataCenter
+                :EducationalBuilding
+                :MedicalFacility
+                :OfficeBuilding
+                :ProductionBuilding
+                :ServiceBuilding
+                :Warehouse
+              )
+] .
+
+
+[ rdf:type owl:AllDisjointClasses ;
+  owl:members ( :Janitor
+                :Manager
+                :Ordinary_Employee
+                :Secretary
+              )
+] .
+
+
+###  Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi

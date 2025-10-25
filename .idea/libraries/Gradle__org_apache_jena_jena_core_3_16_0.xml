@@ -1,0 +1,13 @@
+<component name="libraryTable">
+  <library name="Gradle: org.apache.jena:jena-core:3.16.0">
+    <CLASSES>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.apache.jena/jena-core/3.16.0/24479d2eaad66c5ba8713ad4bf804916964d00ff/jena-core-3.16.0.jar!/" />
+    </CLASSES>
+    <JAVADOC>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.apache.jena/jena-core/3.16.0/822b3288afbe32e9bd68cb24d567bd0e5bd66687/jena-core-3.16.0-javadoc.jar!/" />
+    </JAVADOC>
+    <SOURCES>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.apache.jena/jena-core/3.16.0/6746102094b9c418ffdbb2bab1fdc17904f514d1/jena-core-3.16.0-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>

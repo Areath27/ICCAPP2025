@@ -1,0 +1,13 @@
+<component name="libraryTable">
+  <library name="Gradle: org.apache.jena:jena-iri:3.16.0">
+    <CLASSES>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.apache.jena/jena-iri/3.16.0/35250f60dc7c3dbfded0be9fc118cdf5a5ba7b5d/jena-iri-3.16.0.jar!/" />
+    </CLASSES>
+    <JAVADOC>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.apache.jena/jena-iri/3.16.0/ffaf7bd6fb349b66431543d2484db5200ddc0f03/jena-iri-3.16.0-javadoc.jar!/" />
+    </JAVADOC>
+    <SOURCES>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.apache.jena/jena-iri/3.16.0/bcaf23b37cfadb985857ebf08dc61fb3d0b8a78d/jena-iri-3.16.0-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>

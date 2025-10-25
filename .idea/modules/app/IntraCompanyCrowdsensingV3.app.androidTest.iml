@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module external.linked.project.id=":app:androidTest" external.linked.project.path="$MODULE_DIR$/../../../app" external.root.project.path="$MODULE_DIR$/../../.." external.system.id="GRADLE" external.system.module.type="sourceSet" type="JAVA_MODULE" version="4">
+  <component name="FacetManager">
+    <facet type="kotlin-language" name="Kotlin">
+      <configuration version="4" platform="JVM 1.8" allPlatforms="JVM [1.8]" useProjectSettings="false">
+        <compilerSettings>
+          <option name="additionalArguments" value="-Xallow-no-source-files" />
+        </compilerSettings>
+        <compilerArguments>
+          <option name="destination" value="$MODULE_DIR$/../../../app/build/tmp/kotlin-classes/debugAndroidTest" />
+          <option name="classpath" value="$MODULE_DIR$/../../../app/build/intermediates/compile_and_runtime_not_namespaced_r_class_jar/debugAndroidTest/R.jar;F:/praca magisterska/IntraCompanyCrowdsensingV3-main/app/build/intermediates/app_classes/debug/classes.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/9d5dc76308616efcd898927811fe993d/jetified-junit-1.1.3-api.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/3310f4ea46e69357263cd4bebe13dcef/espresso-core-3.4.0-api.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/e7e096855ee6417a37829daabe267bb5/runner-1.4.0-api.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/58ac369d009c0f2d1c830b4510ec26d2/jetified-junit-4.12.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/4048a396a674ac0e60f68e8d40e13d6d/jetified-hamcrest-integration-1.3.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/45b432a35b3c0aa2438d8de7008bc436/jetified-hamcrest-library-1.3.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/fad81697f14954a54020647097f7f04e/jetified-hamcrest-core-1.3.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/37671948245a64b1a663a4b39f6b8ec2/jetified-core-1.4.0-api.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/e8dcb264c72c3e5c79b13c45e5091249/jetified-core-ktx-1.3.2-api.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/398f781cab2f8bd9c2e6f907c084772b/material-1.4.0-api.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/83aa27ef11453ce9aaa07fb12c7f712d/appcompat-1.2.0-api.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/24d1cf3e6645fea0c915cbfe7584de27/jetified-firebase-firestore-ktx-24.0.2-api.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/25e587c62bc0800e634f3f0484a27d15/jetified-firebase-storage-ktx-20.0.1-api.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/36204d9bac8d731193ed012f876c083d/jetified-storage-1.4.0-api.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/b3ba2607315adab5646b59c081c0d56d/monitor-1.4.0-api.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/c53a3a41a6e81a1888d944951c93ba15/jetified-firebase-auth-21.0.2-api.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/4d945a61105a91d91d8f1a0bac356aad/browser-1.0.0-api.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/6d1dbc3eb695bd45b9d2dab57804c8c6/legacy-support-core-ui-1.0.0-api.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/25f87faaf628a28ce3bf609b6b25a354/cursoradapter-1.0.0-api.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/f27cc1cc417ed36005ef85de60e4aa50/jetified-viewpager2-1.0.0-api.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/5c030fcfcf1e4648b2dcf07a7c92fbfd/jetified-firebase-common-ktx-20.1.0-api.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/41051f67041086b42836d270eda52be9/jetified-firebase-firestore-24.0.2-api.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/1248e29f46e202675a877fbfcd9ef1c1/jetified-firebase-storage-20.0.1-api.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/585b206a8c31df248df88123eb35875d/jetified-firebase-auth-interop-20.0.0-api.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/a8ce36ed6b6398eb3155dd2bb118f916/jetified-firebase-appcheck-interop-16.0.0-beta02-api.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/878a3803362373a484b65636250ac920/jetified-firebase-common-20.1.0-api.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/d2f5e0b3391c5bdeb026c5639305b8fb/jetified-play-services-auth-api-phone-17.4.0-api.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/c70bd5fd61d29e9159f262bfa1b3c169/jetified-play-services-safetynet-17.0.0-api.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/2af36afbf54c18e2d03d6bc0c77e9299/jetified-firebase-database-collection-18.0.1-api.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/87beffaa816ac21ed7ca7e973d2e631d/jetified-play-services-base-18.0.1-api.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/d7b97c6b2eed07e925866cf736a6615f/jetified-play-services-tasks-18.0.1-api.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/5db92eb86efa1560e0bc1ce230ea1d1f/jetified-play-services-basement-18.0.0-api.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/95d8f6c57cf0de31f79b89f3b1b366ad/fragment-1.1.0-api.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/ebdbb96e6f378a3169cdd072c2246735/jetified-appcompat-resources-1.2.0-api.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/958f437fada1ee0a3dc1ed39342140d5/drawerlayout-1.0.0-api.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/1940bf4a9937011998e3b151e8b36a18/coordinatorlayout-1.1.0-api.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/35995cd5064bd918a6d4d6a21736d7b8/dynamicanimation-1.0.0-api.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/8e66abea088ba80437e95cda4d3b944f/transition-1.2.0-api.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/596523bce2f75870ee9caa3d64022329/vectordrawable-animated-1.1.0-api.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/c3e29906e85947d2d8f8da8b5d94381c/vectordrawable-1.1.0-api.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/cf42013a53bd30b55475a421bb427b98/viewpager-1.0.0-api.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/22f8a3e1381bc592c469ebb45a7c4270/legacy-support-core-utils-1.0.0-api.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/fd66eed05b79ce34a11de21f44a22166/loader-1.0.0-api.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/16152b4990811e1fc7524bacd09bc03f/jetified-activity-1.0.0-api.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/ed22db7eec3ccc66d83474bae9f9d40e/recyclerview-1.1.0-api.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/817a98a954a7db40049de19d00d5f503/slidingpanelayout-1.0.0-api.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/9ee88e1483b763325f5488698718b4c7/customview-1.0.0-api.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/84715522d8d2ecf3ced8a05095214cc4/swiperefreshlayout-1.0.0-api.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/a11dd86272f77556bd34f10ac46ba922/asynclayoutinflater-1.0.0-api.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/c259a1a854cb8b5579ac7d7de1d4142a/core-1.5.0-api.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/2d31ed726986b2ebb59c153998c71ed3/cardview-1.0.0-api.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/c136fa43fb1770c461f310e96b43be31/jetified-firebase-components-17.0.0-api.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/438a7af48abc117794f038dc8794c02f/localbroadcastmanager-1.0.0-api.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/7f428862556b9e61a8a04f1c10cfd31e/lifecycle-runtime-2.1.0-api.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/1ce61e7994be27c59dbe64f225b02653/jetified-savedstate-1.0.0-api.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/bc3bc76445ad5bc3747872ecd7c8d499/work-runtime-ktx-2.7.0-api.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/e9a513c9463f7a0fa7c96d6373198594/work-runtime-2.7.0-api.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/3d6e89133e8702fb16df9c9758ec2f2f/lifecycle-livedata-2.1.0-api.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/347685689a51bcc0747c472e8de9c170/lifecycle-livedata-core-2.1.0-api.jar;C:/Users/wojtek/.gradle/caches/modules-2/files-2.1/androidx.lifecycle/lifecycle-common/2.1.0/c67e7807d9cd6c329b9d0218b2ec4e505dd340b7/lifecycle-common-2.1.0.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/37c86810d742d45be9183bd5b3fdad33/versionedparcelable-1.1.1-api.jar;C:/Users/wojtek/.gradle/caches/modules-2/files-2.1/androidx.collection/collection/1.1.0/1f27220b47669781457de0d600849a5de0e89909/collection-1.1.0.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/cac42ee53270037094da8ae79c540302/interpolator-1.0.0-api.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/01a1720c076737dc06d05dda6e2cd8e9/lifecycle-viewmodel-2.1.0-api.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/469d4682623721ff13a60f093d907e30/documentfile-1.0.0-api.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/3e56b175ada846a4456e304eaa65aaa1/print-1.0.0-api.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/d78e4be95ea6c7479e42f0bf69fb70cc/core-runtime-2.1.0-api.jar;C:/Users/wojtek/.gradle/caches/modules-2/files-2.1/androidx.arch.core/core-common/2.1.0/b3152fc64428c9354344bd89848ecddc09b6f07e/core-common-2.1.0.jar;C:/Users/wojtek/.gradle/caches/modules-2/files-2.1/androidx.annotation/annotation/1.2.0/57136ff68ee784c6e19db34ed4a175338fadfde1/annotation-1.2.0.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/8d96dfaa80f6fde18fc721ee52b0b32f/jetified-grpc-protobuf-lite-1.44.1.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/a0ee9fb379ceac8753440700867fd699/jetified-grpc-stub-1.44.1.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/b1ecd6f948f8ccee7616a1db0f289f28/jetified-grpc-android-1.44.1-api.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/86a8564f6c536d1051c0b02e5bdb088c/jetified-grpc-okhttp-1.44.1.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/be376ea80e486ff86146395a6dd77f22/jetified-grpc-core-1.44.1.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/659bcca1fe889c41bb28d21ca8765a4b/jetified-grpc-api-1.44.1.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/0730700dcb4a017c01efd5185309a569/jetified-guava-30.1.1-android.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/4cf239574b26666e75f840f1bae74e23/jetified-jsr305-3.0.2.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/0f17d506efd9e2620860eac1f55fcef9/espresso-idling-resource-3.4.0-api.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/c966fe39d8818e299e25383991d412d6/jetified-javawriter-2.1.1.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/e71c8e378820469809ccd1342fa3a276/jetified-javax.inject-1.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/dddf6cdc087afe13472e3550a795f8ae/jetified-gson-2.8.9.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/6dc0199b05a4542000101a0fe25f18e3/jetified-kotlinx-coroutines-android-1.5.0.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/c117d95576562a88be7fa96f45034fa7/jetified-kotlinx-coroutines-core-jvm-1.5.0.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/55d08ff5a17ee8ad9f3c1255796944b6/jetified-kotlin-stdlib-jdk8-1.5.0.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/731ac84466788bd56e87765148b10315/jetified-kotlin-stdlib-jdk7-1.5.0.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/f987bef16d7dafbdfa9560046a6786c5/jetified-kotlin-stdlib-1.5.30.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/2cdb40948b4557153337a2de88d3fbfc/constraintlayout-2.1.2-api.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/a5c1568b3018359786bf02f5253170eb/jetified-jena-core-3.16.0.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/81ee1420f6f4abd74497c6416bdf0ab7/jetified-kotlin-stdlib-common-1.5.30.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/8827eedd8baa6cd9382d55265af606e9/jetified-annotations-13.0.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/4a7293d04ab9100fb38c9425a326c905/jetified-annotation-experimental-1.0.0-api.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/b2899e4439b41e77e973b843b80ccf95/jetified-jena-base-3.16.0.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/512f5b5f2e05d1b5945f4e791e2d53ad/jetified-jena-iri-3.16.0.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/80915bc1ccbf7c420ccfafb0104dccbf/jetified-commons-cli-1.4.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/75b4f5bec1f99c84f2bca31f16fc005b/jetified-firebase-annotations-16.0.0.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/883679efad6e1940b0bae2f3a8eab97a/jetified-protolite-well-known-types-18.0.0-api.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/fd3c9009c4d3a4d19a73baec0ebaf729/jetified-okhttp-2.7.5.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/5c357ac16d968f3332c3b1780ab2a077/jetified-slf4j-api-1.7.30.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/81e685e4db51233a2913e1b907ec4476/jetified-jena-shaded-guava-3.16.0.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/7519bb8c969d5c2e4a7f817989a0ee47/jetified-commons-csv-1.8.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/be241359352be19db0f8313c06f91b14/jetified-commons-io-2.6.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/ec43cf0bcd3fd525ea37d6049230dd2f/jetified-commons-lang3-3.10.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/1706700ca35a968098a637607d3a86bd/jetified-commons-codec-1.14.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/a3e415103ddb6e7e5157ab4a0e7cdce5/jetified-commons-compress-1.20.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/2e66856df76f8035b912a35fe424888b/jetified-collection-0.7.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/24a652034bbe80f5641414e3c648d7a4/jetified-listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/8e7dd91a7f2ff43d212a297d4dfa9807/jetified-startup-runtime-1.0.0-api.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/d6d7a0c3a47314cd2f608e34e5b13c8e/jetified-protobuf-javalite-3.19.2.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/21653294872afc94de1d193394f39e63/jetified-okio-1.6.0.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/4c72e392f50fb67263ae8c68a8344c12/jetified-grpc-context-1.44.1.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/90d260db10a07068810fa120bb9be337/jetified-failureaccess-1.0.1.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/789e52f56dd07a28f412ca2de9f1df8c/jetified-checker-compat-qual-2.5.5.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/71555251e1658c3bfa96f491607e346e/jetified-error_prone_annotations-2.5.1.jar;C:/Users/wojtek/.gradle/caches/transforms-2/files-2.1/ae7c2bce77cf070b924fbd90b1932a53/jetified-j2objc-annotations-1.3.jar;C:/Users/wojtek/AppData/Local/Android/Sdk/platforms/android-32/android.jar;C:/Users/wojtek/AppData/Local/Android/Sdk/build-tools/29.0.3/core-lambda-stubs.jar" />
+          <option name="noStdlib" value="true" />
+          <option name="noReflect" value="true" />
+          <option name="moduleName" value="app_debug" />
+          <option name="friendPaths">
+            <array>
+              <option value="$MODULE_DIR$/../../../app/build/tmp/kotlin-classes/debug" />
+              <option value="$MODULE_DIR$/../../../app/build/intermediates/javac/debug/classes" />
+              <option value="$MODULE_DIR$/../../../app/build/intermediates/app_classes/debug/classes.jar" />
+            </array>
+          </option>
+          <option name="languageVersion" value="1.4" />
+          <option name="apiVersion" value="1.4" />
+          <option name="pluginOptions">
+            <array />
+          </option>
+          <option name="pluginClasspaths">
+            <array />
+          </option>
+          <option name="errors">
+            <ArgumentParseErrors />
+          </option>
+        </compilerArguments>
+      </configuration>
+    </facet>
+    <facet type="android" name="Android">
+      <configuration>
+        <option name="SELECTED_BUILD_VARIANT" value="debug" />
+        <option name="ASSEMBLE_TASK_NAME" value="assembleDebug" />
+        <option name="COMPILE_JAVA_TASK_NAME" value="compileDebugSources" />
+        <afterSyncTasks>
+          <task>generateDebugSources</task>
+        </afterSyncTasks>
+        <option name="ALLOW_USER_CONFIGURATION" value="false" />
+        <option name="MANIFEST_FILE_RELATIVE_PATH" value="/src/main/AndroidManifest.xml" />
+        <option name="RES_FOLDER_RELATIVE_PATH" value="/src/main/res" />
+        <option name="RES_FOLDERS_RELATIVE_PATH" value="file://$MODULE_DIR$/../../../app/src/main/res;file://$MODULE_DIR$/../../../app/src/debug/res;file://$MODULE_DIR$/../../../app/build/generated/res/rs/debug;file://$MODULE_DIR$/../../../app/build/generated/res/resValues/debug" />
+        <option name="TEST_RES_FOLDERS_RELATIVE_PATH" value="file://$MODULE_DIR$/../../../app/src/androidTest/res;file://$MODULE_DIR$/../../../app/src/androidTestDebug/res;file://$MODULE_DIR$/../../../app/build/generated/res/rs/androidTest/debug;file://$MODULE_DIR$/../../../app/build/generated/res/resValues/androidTest/debug" />
+        <option name="ASSETS_FOLDER_RELATIVE_PATH" value="/src/main/assets" />
+      </configuration>
+    </facet>
+  </component>
+  <component name="NewModuleRootManager" LANGUAGE_LEVEL="JDK_1_8" inherit-compiler-output="true">
+    <exclude-output />
+    <content url="file://$MODULE_DIR$/../../../app/build/generated/aidl_source_output_dir/debugAndroidTest/out" />
+    <content url="file://$MODULE_DIR$/../../../app/build/generated/ap_generated_sources/debugAndroidTest/out">
+      <sourceFolder url="file://$MODULE_DIR$/../../../app/build/generated/ap_generated_sources/debugAndroidTest/out" isTestSource="true" generated="true" />
+    </content>
+    <content url="file://$MODULE_DIR$/../../../app/build/generated/renderscript_source_output_dir/debugAndroidTest/out" />
+    <content url="file://$MODULE_DIR$/../../../app/build/generated/res/resValues/androidTest/debug">
+      <sourceFolder url="file://$MODULE_DIR$/../../../app/build/generated/res/resValues/androidTest/debug" type="java-test-resource" />
+    </content>
+    <content url="file://$MODULE_DIR$/../../../app/build/generated/res/rs/androidTest/debug" />
+    <content url="file://$MODULE_DIR$/../../../app/build/generated/source/buildConfig/androidTest/debug">
+      <sourceFolder url="file://$MODULE_DIR$/../../../app/build/generated/source/buildConfig/androidTest/debug" isTestSource="true" generated="true" />
+    </content>
+    <content url="file://$MODULE_DIR$/../../../app/src/androidTest">
+      <sourceFolder url="file://$MODULE_DIR$/../../../app/src/androidTest/java" isTestSource="true" />
+    </content>
+    <content url="file://$MODULE_DIR$/../../../app/src/androidTestDebug" />
+    <orderEntry type="jdk" jdkName="Android API 32 Platform" jdkType="Android SDK" />
+    <orderEntry type="sourceFolder" forTests="false" />
+    <orderEntry type="module" module-name="IntraCompanyCrowdsensingV3.app.main" scope="TEST" />
+    <orderEntry type="library" scope="TEST" name="Gradle: junit:junit:4.12" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: org.hamcrest:hamcrest-integration:1.3" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: org.hamcrest:hamcrest-library:1.3" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: org.hamcrest:hamcrest-core:1.3" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: androidx.lifecycle:lifecycle-common:2.1.0" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: androidx.collection:collection:1.1.0" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: androidx.arch.core:core-common:2.1.0" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: androidx.annotation:annotation:1.2.0" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: io.grpc:grpc-protobuf-lite:1.44.1" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: io.grpc:grpc-stub:1.44.1" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: io.grpc:grpc-okhttp:1.44.1" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: io.grpc:grpc-core:1.44.1" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: io.grpc:grpc-api:1.44.1" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: com.google.guava:guava:30.1.1-android" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: com.google.code.findbugs:jsr305:3.0.2" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: com.squareup:javawriter:2.1.1" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: javax.inject:javax.inject:1" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: com.google.code.gson:gson:2.8.9" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: org.jetbrains.kotlinx:kotlinx-coroutines-android:1.5.0" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: org.jetbrains.kotlinx:kotlinx-coroutines-core-jvm:1.5.0" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: org.jetbrains.kotlin:kotlin-stdlib-jdk8:1.5.0" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: org.jetbrains.kotlin:kotlin-stdlib-jdk7:1.5.0" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: org.jetbrains.kotlin:kotlin-stdlib:1.5.30" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: org.apache.jena:jena-core:3.16.0" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: org.jetbrains.kotlin:kotlin-stdlib-common:1.5.30" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: org.jetbrains:annotations:13.0" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: org.apache.jena:jena-base:3.16.0" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: org.apache.jena:jena-iri:3.16.0" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: commons-cli:commons-cli:1.4" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: com.google.firebase:firebase-annotations:16.0.0" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: com.squareup.okhttp:okhttp:2.7.5" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: org.slf4j:slf4j-api:1.7.30" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: org.apache.jena:jena-shaded-guava:3.16.0" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: org.apache.commons:commons-csv:1.8" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: commons-io:commons-io:2.6" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: org.apache.commons:commons-lang3:3.10" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: commons-codec:commons-codec:1.14" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: org.apache.commons:commons-compress:1.20" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: com.github.andrewoma.dexx:collection:0.7" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: com.google.guava:listenablefuture:9999.0-empty-to-avoid-conflict-with-guava" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: com.google.protobuf:protobuf-javalite:3.19.2" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: com.squareup.okio:okio:1.6.0" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: io.grpc:grpc-context:1.44.1" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: com.google.guava:failureaccess:1.0.1" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: org.checkerframework:checker-compat-qual:2.5.5" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: com.google.errorprone:error_prone_annotations:2.5.1" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: com.google.j2objc:j2objc-annotations:1.3" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: androidx.test.ext:junit:1.1.3@aar" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: androidx.test.espresso:espresso-core:3.4.0@aar" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: androidx.test:runner:1.4.0@aar" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: androidx.test:core:1.4.0@aar" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: androidx.core:core-ktx:1.3.2@aar" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: com.google.android.material:material:1.4.0@aar" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: androidx.appcompat:appcompat:1.2.0@aar" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: com.google.firebase:firebase-firestore-ktx:24.0.2@aar" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: com.google.firebase:firebase-storage-ktx:20.0.1@aar" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: androidx.test.services:storage:1.4.0@aar" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: androidx.test:monitor:1.4.0@aar" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: com.google.firebase:firebase-auth:21.0.2@aar" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: androidx.browser:browser:1.0.0@aar" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: androidx.legacy:legacy-support-core-ui:1.0.0@aar" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: androidx.cursoradapter:cursoradapter:1.0.0@aar" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: androidx.viewpager2:viewpager2:1.0.0@aar" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: com.google.firebase:firebase-common-ktx:20.1.0@aar" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: com.google.firebase:firebase-firestore:24.0.2@aar" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: com.google.firebase:firebase-storage:20.0.1@aar" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: com.google.firebase:firebase-auth-interop:20.0.0@aar" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: com.google.firebase:firebase-appcheck-interop:16.0.0-beta02@aar" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: com.google.firebase:firebase-common:20.1.0@aar" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: com.google.android.gms:play-services-auth-api-phone:17.4.0@aar" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: com.google.android.gms:play-services-safetynet:17.0.0@aar" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: com.google.firebase:firebase-database-collection:18.0.1@aar" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: com.google.android.gms:play-services-base:18.0.1@aar" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: com.google.android.gms:play-services-tasks:18.0.1@aar" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: com.google.android.gms:play-services-basement:18.0.0@aar" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: androidx.fragment:fragment:1.1.0@aar" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: androidx.appcompat:appcompat-resources:1.2.0@aar" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: androidx.drawerlayout:drawerlayout:1.0.0@aar" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: androidx.coordinatorlayout:coordinatorlayout:1.1.0@aar" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: androidx.dynamicanimation:dynamicanimation:1.0.0@aar" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: androidx.transition:transition:1.2.0@aar" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: androidx.vectordrawable:vectordrawable-animated:1.1.0@aar" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: androidx.vectordrawable:vectordrawable:1.1.0@aar" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: androidx.viewpager:viewpager:1.0.0@aar" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: androidx.legacy:legacy-support-core-utils:1.0.0@aar" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: androidx.loader:loader:1.0.0@aar" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: androidx.activity:activity:1.0.0@aar" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: androidx.recyclerview:recyclerview:1.1.0@aar" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: androidx.slidingpanelayout:slidingpanelayout:1.0.0@aar" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: androidx.customview:customview:1.0.0@aar" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: androidx.swiperefreshlayout:swiperefreshlayout:1.0.0@aar" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: androidx.asynclayoutinflater:asynclayoutinflater:1.0.0@aar" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: androidx.core:core:1.5.0@aar" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: androidx.cardview:cardview:1.0.0@aar" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: com.google.firebase:firebase-components:17.0.0@aar" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: androidx.localbroadcastmanager:localbroadcastmanager:1.0.0@aar" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: androidx.lifecycle:lifecycle-runtime:2.1.0@aar" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: androidx.savedstate:savedstate:1.0.0@aar" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: androidx.work:work-runtime-ktx:2.7.0@aar" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: androidx.work:work-runtime:2.7.0@aar" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: androidx.lifecycle:lifecycle-livedata:2.1.0@aar" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: androidx.lifecycle:lifecycle-livedata-core:2.1.0@aar" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: androidx.versionedparcelable:versionedparcelable:1.1.1@aar" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: androidx.interpolator:interpolator:1.0.0@aar" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: androidx.lifecycle:lifecycle-viewmodel:2.1.0@aar" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: androidx.documentfile:documentfile:1.0.0@aar" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: androidx.print:print:1.0.0@aar" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: androidx.arch.core:core-runtime:2.1.0@aar" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: io.grpc:grpc-android:1.44.1@aar" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: androidx.test.espresso:espresso-idling-resource:3.4.0@aar" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: androidx.constraintlayout:constraintlayout:2.1.2@aar" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: androidx.annotation:annotation-experimental:1.0.0@aar" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: com.google.firebase:protolite-well-known-types:18.0.0@aar" level="project" />
+    <orderEntry type="library" scope="TEST" name="Gradle: androidx.startup:startup-runtime:1.0.0@aar" level="project" />
+  </component>
+  <component name="TestModuleProperties" production-module="IntraCompanyCrowdsensingV3.app.main" />
+</module>
